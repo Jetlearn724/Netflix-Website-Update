@@ -1,0 +1,56 @@
+@import'./button';
+@import "./variables";
+
+body {
+    background-color: black;
+    color: white;
+}
+
+.top {
+    background-image: url("https://dkr0pu7ej5xex.cloudfront.net/wp-content/uploads/2017/04/24135159/Netflix-Background.jpg");
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: 100% 100%;
+}
+
+hr {
+    height: 6px;
+    background-color: #969191;
+    border-width: 0;
+}
+
+.top span {
+    display: inline;
+}
+
+#head {
+    @include padding(90%, 0%)
+}
+
+.center {
+    margin-top: 15%;
+    margin-left: 10%;
+    margin: bottom 15%;
+    display: $display_ib;
+    color: $textcolor;
+
+    span {
+        font-size: 60px;
+    }
+}
+
+table {
+    width: 100%;
+    background-color: $bgcolor;
+
+    td {
+        width: 50%;
+
+    }
+
+    hr {
+        height: 6px;
+        background-color: #969191;
+        border-width: 0;
+    }
+}
